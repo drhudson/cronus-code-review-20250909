@@ -1,0 +1,6 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Allow: /t/
+
+Sitemap: https://whatdidyougetdonetoday.ai/sitemap.xml

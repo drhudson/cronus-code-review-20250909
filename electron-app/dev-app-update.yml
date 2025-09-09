@@ -1,0 +1,3 @@
+provider: generic
+url: https://cronusnewupdates.s3.amazonaws.com/latest-mac.yml
+updaterCacheDirName: electron-app-updater
